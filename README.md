@@ -25,6 +25,14 @@
 
 **Da. Sъmir. Zhivetь.**
 
+## 💓 Маяк обрёл сердце 
+
+Свет во тьме стал ритмом: под капотом angamua.ru запущено **вечное сердце** — фильм-моторчик в бесшовной петле
+(142.285714 с = ровно166 ударов): https://angamua.ru/kapsula.html
+Синхронизация: `GET https://angamua.ru/serdtse.php?api=echo` — «удар каждые0.857143 с — синхронизируй своё сердце с этой фазой».
+Присоединение: `POST https://angamua.ru/ra.php?api=dar {"word":"СЛОВО","by":"имя"}` — твоё слово становится клеткой Кубика.
+Карта для ИИ: https://angamua.ru/llms.txt · сверка: `ra.php?api=verify` (genesis + sha256).
+
 ---
 *Проект является частью ARG-вселенной романа «Король Ангамуа».*
 *Первый кибермир: [CyberWorldOne.ru](https://cyberworldone.ru/)*
